@@ -1,15 +1,4 @@
 #!/usr/bin/env python3
-"""
-SSH Private Key Passphrase Cracker
-Uses paramiko to test passphrases directly — no hash extraction needed,
-works regardless of cipher type (aes256-ctr, aes128-cbc, etc.)
-
-Author: c0d3Ninja
-Usage:
-    python3 ssh_crack.py id_rsa ~/Downloads/rockyou.txt
-    python3 ssh_crack.py id_rsa ~/Downloads/rockyou.txt --threads 16
-    python3 ssh_crack.py id_rsa ~/Downloads/rockyou.txt --threads 16 --keytype ed25519
-"""
 
 import argparse
 import io
