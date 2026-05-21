@@ -100,4 +100,3 @@ Automatically detects and tries all available key types in your paramiko version
 
 - Use `--threads 32` or higher on multi-core machines — paramiko's key parsing releases the GIL so threading scales well
 - `rockyou.txt` covers most CTF/HTB passphrases; if it misses, try rules-based mutations with `hashcat --stdout -r best64.rule wordlist.txt > mutated.txt` then feed that to this tool
-- Combine with `camaleon_lfi.py` to pull the key off the target first, then crack locally
